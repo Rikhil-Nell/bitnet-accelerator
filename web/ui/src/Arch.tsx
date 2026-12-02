@@ -29,7 +29,7 @@ export default function Arch(props: { pl?: boolean; arm?: boolean; label?: strin
 
       {/* HP ports + units */}
       <rect x="300" y="24" width="270" height="282" rx="12" fill="none" stroke="var(--accent)" stroke-dasharray="4 4" />
-      <text x="435" y="18" text-anchor="middle" font-size="12" fill="var(--accent)" font-weight="600">FPGA fabric (PL), 143 MHz</text>
+      <text x="435" y="18" text-anchor="middle" font-size="12" fill="var(--accent)" font-weight="600">FPGA logic: designed for 142.857 MHz, 100 MHz on USB power</text>
       <For each={units}>{(u) => (
         <g>
           <line x1="166" y1={uy(u) + 22} x2="318" y2={uy(u) + 22} stroke="var(--accent)" stroke-width="3"
